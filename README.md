@@ -22,7 +22,7 @@ Muito negócio bom ainda não tem site porque o processo assusta: jargão, preç
 |---|---|
 | **Papel** | Fundador, design e desenvolvimento |
 | **Público** | Micro e pequenas empresas |
-| **Clientes** | Clínica Dra. Gabriela Medeiros e Tonny Cabelos |
+| **Cliente** | Clínica Dra. Gabriela Medeiros |
 | **Situação** | Ativo |
 
 ## O que ele faz
@@ -57,7 +57,7 @@ As quatro etapas do processo seguem a pirâmide da marca, de baixo para cima.
 
 ## Situação atual
 
-Projeto ativo, com dois clientes atendidos.
+Projeto ativo, com clientes atendidos.
 
 ---
 
